@@ -31,11 +31,6 @@ hash = "59f9ea64b87d219b3a3b75b1622cbe5eaa13748b8c657a40d38c0622e1c55e2c"
 metafile = true
 
 [[files]]
-file = "mods/balm.pw.toml"
-hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
-metafile = true
-
-[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "816ae53b09d3b3c2e3b4e74470bf2332fcde8a5ae322e1a39bd11656ef1fa8e6"
 metafile = true
@@ -88,11 +83,6 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
-metafile = true
-
-[[files]]
-file = "mods/geckolib.pw.toml"
-hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
