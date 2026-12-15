@@ -1,0 +1,13 @@
+name = "LibTooltips"
+filename = "libtooltips-4.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a1234d5dc1b35fad9bfeea8b66b114d46825504d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10225215
+project-id = 1370245

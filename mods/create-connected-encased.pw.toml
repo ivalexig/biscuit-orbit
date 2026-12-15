@@ -1,0 +1,13 @@
+name = "Create Connected: Encased"
+filename = "create_connected_encased-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a6947af13ef09fbe54a87a7bdc066b154aad8bad"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10126448
+project-id = 1721967

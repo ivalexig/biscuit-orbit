@@ -1,0 +1,171 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/aquacompat.pw.toml"
+hash = "2898eb9b40026a5d1698650c0103a65bd3ba14e257b3104c0bd9ee10db0e0465"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture-2-lava-fishing-addon.pw.toml"
+hash = "b75d106b6622dfe04daa4f115c309e9e494361ee06a554d7104d6862c7ded8e0"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture-buddycards.pw.toml"
+hash = "eb6d573144143cb95e8d9d04cbde0898850aa4344a3e795cde2fd3f79d73a965"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture-delight.pw.toml"
+hash = "918cbc479cfc5c66ee234bc3f71ee584c1ab596f0d88aaa59bf66ca3b404c5db"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "764c9077757330d64191b2461bb5d2277025bd9fe140c80d4a65a14e9502e8ff"
+metafile = true
+
+[[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "59f9ea64b87d219b3a3b75b1622cbe5eaa13748b8c657a40d38c0622e1c55e2c"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "816ae53b09d3b3c2e3b4e74470bf2332fcde8a5ae322e1a39bd11656ef1fa8e6"
+metafile = true
+
+[[files]]
+file = "mods/buddycards.pw.toml"
+hash = "b0e050aea883b160c9b4b5ec012ed633c18961a879d4b38be5b31418228a148d"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "36653f8b0a058dfd69dc753d39818fcdb24524e2e77f79ed7f0aa15be0c34afd"
+metafile = true
+
+[[files]]
+file = "mods/create-connected-encased.pw.toml"
+hash = "35831a3bccacbcbaa5a5e5815feaf5b91875df1598e71694cde7fcacdd2df7bf"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
+metafile = true
+
+[[files]]
+file = "mods/enders-delight.pw.toml"
+hash = "1598c4eaca8666404c4d1dbf117c7afff4aaa384cd3d4dc131a8a11b7dfc1616"
+metafile = true
+
+[[files]]
+file = "mods/fancy-tab-sections.pw.toml"
+hash = "f5d173ad2b31e193cda9ba84e929de45c13a99e7007d73ba6cced3fd35a0075a"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum-neoforge.pw.toml"
+hash = "2430725f707388faf92ac94cd35f6c480ea0f48e4a05980f2241ec30cf235fb2"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "54dfa41c0fe0d37712ffd6de9f3582ec0d9d470060d492e568d7128f05c6b84c"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic-starcatcher-compatibility.pw.toml"
+hash = "f6c9c353b3cf88dfb79ddb6e09c89c30a447aef3b1ebd82f8b126c04bd1f7c64"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic.pw.toml"
+hash = "7c93a92b73e472b8f0af092e095f6c1bd29fab6a3a4656ec3a674bcab6083b8a"
+metafile = true
+
+[[files]]
+file = "mods/kotlinlangforge.pw.toml"
+hash = "8578c03f3cb1d37a7fa604f96b7e0dda7807cb95d2652e352e46789a5e6f6eb3"
+metafile = true
+
+[[files]]
+file = "mods/libtooltips.pw.toml"
+hash = "2ad184c8dd333375d93a16e12de1ac0e645891bd797a53e3543c8cb4f61b7221"
+metafile = true
+
+[[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "622f66a4a2c21655005b1b56af83361e7daae270d375d0d5bf38c8a1f78d40cf"
+metafile = true
+
+[[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "67f092232a92992046932f1f157c883d6a560c6ffe1de61b1fc6c7e83a0a9f52"
+metafile = true
+
+[[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "83af3a46d3e6592aa591a627dc53d81ce26977a68a410da6c5722f1c241d7f25"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-carrot-edition.pw.toml"
+hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
+metafile = true
+
+[[files]]
+file = "mods/starcatcher.pw.toml"
+hash = "4d2b605c4d3975208b6e29fe2e6bf7d4a1c46c1929bacbc7466c94431af4d3a0"
+metafile = true
+
+[[files]]
+file = "mods/starcatchers-delight.pw.toml"
+hash = "ca0f450510195dd10130e4bbae04a06891c6aa5e1b324bbeac5b1a57bd274931"
+metafile = true
+
+[[files]]
+file = "mods/tidal-towns.pw.toml"
+hash = "3f5f5a5b8b4d86ca506ae95057bd89f71d6315bbbe6043f7c6faf71547ec33d1"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "af78bb5306aa88d89bdc0274e6a9541283e61e39e2df92516a965866b79ff3bd"
+metafile = true
+
+[[files]]
+file = "mods/variants-and-ventures.pw.toml"
+hash = "8c1aa95604d127a21634ebf246ffa749e172f521250fadf8409844cf71e2acd8"
+metafile = true
+
+[[files]]
+file = "mods/wds-selling-bin.pw.toml"
+hash = "003b8a0dfff60a95be6e64936c123ca9b0ff78c56870c5ec147d40c13da8b1e7"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "f2dfce29433a6b2a3349db5f4913f4077c74d2e7982c8c4ec51fac5ab09d21ad"
+metafile = true

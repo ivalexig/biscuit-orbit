@@ -1,0 +1,13 @@
+name = "Aquaculture Buddycards [Frontport]"
+filename = "aquaculturebuddycards-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f51bee008c1e0d02600c065a55c3abe594fc208f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9254612
+project-id = 1651049

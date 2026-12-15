@@ -1,0 +1,13 @@
+name = "Buddycards"
+filename = "buddycards-1.21.1-5.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "09313e8a3b56dbe094ebb5269019bebe4c200c8f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10042895
+project-id = 425991

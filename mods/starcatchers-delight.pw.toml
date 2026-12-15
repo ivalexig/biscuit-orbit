@@ -1,0 +1,13 @@
+name = "Starcatcher's Delight - Let's Do: Kaleidoscope edition"
+filename = "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6e36d26624e4523ef97c004731b1a05b6afda64b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10153548
+project-id = 1450970
