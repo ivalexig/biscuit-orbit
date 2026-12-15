@@ -3,11 +3,11 @@ filename = "aquacompat-0.1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "cb408a826f16d5842e9d0deded7f0804a0810af1"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/xY7o6Vvq/versions/QUFa5Twv/aquacompat-0.1.1.jar"
+hash-format = "sha512"
+hash = "d4ccb859a50027e99ab378a467c9d0518c42008845afceabc584c5770354a83f380a9e60ea7df354ed5c3c625cf39136f11e038bb12aac74afc22bd83d8f1f59"
 
 [update]
-[update.curseforge]
-file-id = 8376978
-project-id = 1511779
+[update.modrinth]
+mod-id = "xY7o6Vvq"
+version = "QUFa5Twv"

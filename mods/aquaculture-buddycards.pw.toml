@@ -3,11 +3,11 @@ filename = "aquaculturebuddycards-1.21.1-2.0.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f51bee008c1e0d02600c065a55c3abe594fc208f"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/kreM5YZp/versions/mhuScu1y/aquaculturebuddycards-1.21.1-2.0.1.jar"
+hash-format = "sha512"
+hash = "47b460c7b53d8d4ccf741029fb6aadd54c63d9ecdd0e9145c5fd8093b8ea161ccf4a3f64e6b37e720581c41f2ed6fe115ef2af71600a4898635ea7db9a3bb049"
 
 [update]
-[update.curseforge]
-file-id = 9254612
-project-id = 1651049
+[update.modrinth]
+mod-id = "kreM5YZp"
+version = "mhuScu1y"

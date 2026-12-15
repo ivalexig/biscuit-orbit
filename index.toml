@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/aquacompat.pw.toml"
-hash = "2898eb9b40026a5d1698650c0103a65bd3ba14e257b3104c0bd9ee10db0e0465"
+hash = "5278282afead10e61b844e7c47bad89fab5cf20f92a293f1ad9a3ba708a7904f"
 metafile = true
 
 [[files]]
@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/aquaculture-buddycards.pw.toml"
-hash = "eb6d573144143cb95e8d9d04cbde0898850aa4344a3e795cde2fd3f79d73a965"
+hash = "276e6d1fb12d66f6fe8740fe198675494b05b533c6a0175c21c9ffc3c865ff5e"
 metafile = true
 
 [[files]]
@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/aquaculture.pw.toml"
-hash = "764c9077757330d64191b2461bb5d2277025bd9fe140c80d4a65a14e9502e8ff"
+hash = "6796a0cc60150693f70ffb1e27ea5e33115b369872c39dad6178cd3a79f99b29"
 metafile = true
 
 [[files]]
@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/buddycards.pw.toml"
-hash = "b0e050aea883b160c9b4b5ec012ed633c18961a879d4b38be5b31418228a148d"
+hash = "8abee6b1e0a2ca66a53f65852e9e260f6b0e2052128573304693d871bdc8498d"
 metafile = true
 
 [[files]]
@@ -58,6 +58,11 @@ metafile = true
 [[files]]
 file = "mods/create-connected.pw.toml"
 hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
