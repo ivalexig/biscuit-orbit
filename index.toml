@@ -61,11 +61,6 @@ hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
 
 [[files]]
-file = "mods/curios.pw.toml"
-hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
-metafile = true
-
-[[files]]
 file = "mods/enders-delight.pw.toml"
 hash = "1598c4eaca8666404c4d1dbf117c7afff4aaa384cd3d4dc131a8a11b7dfc1616"
 metafile = true
