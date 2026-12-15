@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/aquaculture-delight.pw.toml"
-hash = "918cbc479cfc5c66ee234bc3f71ee584c1ab596f0d88aaa59bf66ca3b404c5db"
+hash = "aa3a2b60567657cf093c5ec9d384df99c8ba94f7907305c18d8f50c784957a90"
 metafile = true
 
 [[files]]
@@ -91,8 +91,13 @@ hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "54dfa41c0fe0d37712ffd6de9f3582ec0d9d470060d492e568d7128f05c6b84c"
+hash = "d9dcb694d5b425170563796de784801f1614d6be410df4ca68f64c239024c496"
 metafile = true
 
 [[files]]
@@ -103,6 +108,11 @@ metafile = true
 [[files]]
 file = "mods/hybrid-aquatic.pw.toml"
 hash = "7c93a92b73e472b8f0af092e095f6c1bd29fab6a3a4656ec3a674bcab6083b8a"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
