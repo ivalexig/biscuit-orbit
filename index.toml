@@ -11,11 +11,6 @@ hash = "b75d106b6622dfe04daa4f115c309e9e494361ee06a554d7104d6862c7ded8e0"
 metafile = true
 
 [[files]]
-file = "mods/aquaculture-buddycards.pw.toml"
-hash = "276e6d1fb12d66f6fe8740fe198675494b05b533c6a0175c21c9ffc3c865ff5e"
-metafile = true
-
-[[files]]
 file = "mods/aquaculture-delight.pw.toml"
 hash = "aa3a2b60567657cf093c5ec9d384df99c8ba94f7907305c18d8f50c784957a90"
 metafile = true
@@ -33,11 +28,6 @@ metafile = true
 [[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "816ae53b09d3b3c2e3b4e74470bf2332fcde8a5ae322e1a39bd11656ef1fa8e6"
-metafile = true
-
-[[files]]
-file = "mods/buddycards.pw.toml"
-hash = "8abee6b1e0a2ca66a53f65852e9e260f6b0e2052128573304693d871bdc8498d"
 metafile = true
 
 [[files]]
