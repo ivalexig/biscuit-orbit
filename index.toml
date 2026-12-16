@@ -131,6 +131,26 @@ hash = "83af3a46d3e6592aa591a627dc53d81ce26977a68a410da6c5722f1c241d7f25"
 metafile = true
 
 [[files]]
+file = "mods/silent-gear-jade-tiers.pw.toml"
+hash = "c40ce177153a722e7eb822a00364753485aec2f8a0152339f914b3efa8ee7c2f"
+metafile = true
+
+[[files]]
+file = "mods/silent-gear-jei.pw.toml"
+hash = "9977196b80325078b4f85de724dbe7dc9d3d559ba2dc010d8f3008bce71b44bd"
+metafile = true
+
+[[files]]
+file = "mods/silent-gear.pw.toml"
+hash = "5d4ebd6e6bb43b6572ea180dc2d6f68529dff3191b8a951c6836a3b30b06ed9f"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib.pw.toml"
+hash = "c69dcffbc7e5fd5a78a8292d696d589be53e9a6c3edbb8317d9fc441b54589f9"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Silent Gear Jade Tiers"
+filename = "silentgear_jade_tiers-1.11.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc797ec0938f616f21fa1d76720be635f8b9f483"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8880036
+project-id = 1563627
