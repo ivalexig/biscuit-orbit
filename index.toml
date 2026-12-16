@@ -136,11 +136,6 @@ hash = "c40ce177153a722e7eb822a00364753485aec2f8a0152339f914b3efa8ee7c2f"
 metafile = true
 
 [[files]]
-file = "mods/silent-gear-jei.pw.toml"
-hash = "9977196b80325078b4f85de724dbe7dc9d3d559ba2dc010d8f3008bce71b44bd"
-metafile = true
-
-[[files]]
 file = "mods/silent-gear-simulator.pw.toml"
 hash = "13eaf9f0d592ad618ac0e290624556f9aec792c625230c6cecf3dcf4f86f0de6"
 metafile = true
