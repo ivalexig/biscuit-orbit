@@ -46,6 +46,11 @@ hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
 
 [[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "77ce980e3169f6c78eb43e845b5b131b042b88699fd88e7aa111c121fe0be15f"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
@@ -111,6 +116,11 @@ hash = "2ad184c8dd333375d93a16e12de1ac0e645891bd797a53e3543c8cb4f61b7221"
 metafile = true
 
 [[files]]
+file = "mods/maphorizons.pw.toml"
+hash = "9c44a308cb516094f844dfb3f1c34f321be14e1c0143c47b8b7ce36d25a2be63"
+metafile = true
+
+[[files]]
 file = "mods/my-nethers-delight.pw.toml"
 hash = "622f66a4a2c21655005b1b56af83361e7daae270d375d0d5bf38c8a1f78d40cf"
 metafile = true
@@ -168,4 +178,9 @@ metafile = true
 [[files]]
 file = "mods/worldedit.pw.toml"
 hash = "f2dfce29433a6b2a3349db5f4913f4077c74d2e7982c8c4ec51fac5ab09d21ad"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
 metafile = true
