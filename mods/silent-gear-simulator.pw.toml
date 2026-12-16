@@ -1,0 +1,13 @@
+name = "Silent Gear Simulator"
+filename = "sgsim-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0c177a5576c9f469c96dd611b2d6664ae6441ce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10089184
+project-id = 1790315
